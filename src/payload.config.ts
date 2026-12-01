@@ -5,6 +5,7 @@ import { buildConfig, type Payload } from 'payload'
 import { fileURLToPath } from 'url'
 import sharp from 'sharp'
 import nodemailer from 'nodemailer'
+import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
 import { Reviews } from './collections/Reviews'
 import { Wishlists } from './collections/Wishlists'
 import Razorpay from 'razorpay'
@@ -20,6 +21,11 @@ import { Orders } from './collections/Orders'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
+const blobToken = process.env.BLOB_READ_WRITE_TOKEN
+
+if (process.env.VERCEL === '1' && !blobToken) {
+  throw new Error('BLOB_READ_WRITE_TOKEN is required for Vercel deployments.')
+}
 
 async function calculateCouponDiscount(payload: Payload, rawCode: unknown, subtotal: number) {
   const code = String(rawCode || '')
@@ -87,7 +93,14 @@ export default buildConfig({
     },
   }),
   sharp,
-  plugins: [],
+  plugins: [
+    vercelBlobStorage({
+      collections: { media: true },
+      clientUploads: true,
+      token: blobToken,
+      enabled: Boolean(blobToken),
+    }),
+  ],
 
   endpoints: [
     {
