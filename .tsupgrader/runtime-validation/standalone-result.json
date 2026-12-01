@@ -1,0 +1,124 @@
+{
+  "planHash": "bb5e7282d2ec8b10e16414aa4787d89dded80977a8c6dc072fb494f5603210d0",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-01T07:13:38.2803761Z",
+  "retryCount": 2,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "typescript-no-emit",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "",
+        "durationMs": 11901
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E payload-learning@1.0.0 test:int\r\n\u003E cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts\r\n\r\n\r\n\u001B[1m\u001B[46m RUN \u001B[49m\u001B[22m \u001B[36mv4.0.18 \u001B[39m\u001B[90mC:/Users/neers/Downloads/React js/payload-learning\u001B[39m\r\n\r\n[\u28F7] Pulling schema from database...\r\n\u001B[2K\u001B[1G[\u28EF] Pulling schema from database...\r\n\u001B[2K\u001B[1G[\u28DF] Pulling schema from database...\r\n\u001B[2K\u001B[1G[\u2713] Pulling schema from database...\r\n \u001B[32m\u2713\u001B[39m tests/int/api.int.spec.ts \u001B[2m(\u001B[22m\u001B[2m1 test\u001B[22m\u001B[2m)\u001B[22m\u001B[33m 1009\u001B[2mms\u001B[22m\u001B[39m\r\n\r\n\u001B[2m Test Files \u001B[22m \u001B[1m\u001B[32m1 passed\u001B[39m\u001B[22m\u001B[90m (1)\u001B[39m\r\n\u001B[2m      Tests \u001B[22m \u001B[1m\u001B[32m1 passed\u001B[39m\u001B[22m\u001B[90m (1)\u001B[39m\r\n\u001B[2m   Start at \u001B[22m 12:43:17\r\n\u001B[2m   Duration \u001B[22m 7.23s\u001B[2m (transform 205ms, setup 47ms, import 4.50s, tests 1.01s, environment 1.44s)\u001B[22m\r\n\r\n",
+        "durationMs": 8702,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 1,
+          "testsPassed": 1,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "browser-e2e-tests",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 1,
+        "outputSample": "\r\n\u003E payload-learning@1.0.0 test:e2e\r\n\u003E cross-env NODE_OPTIONS=\u0022--no-deprecation --import=tsx/esm\u0022 playwright test --config=playwright.config.ts\r\n\r\n\r\nRunning 4 tests using 2 workers\r\n\r\n[1/4] [chromium] \u203A tests\\e2e\\frontend.e2e.spec.ts:11:3 \u203A Frontend \u203A can go on homepage\r\n  1) [chromium] \u203A tests\\e2e\\frontend.e2e.spec.ts:11:3 \u203A Frontend \u203A can go on homepage \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\r\n\r\n    Error: browserType.launch: Executable doesn\u0027t exist at C:\\Users\\neers\\AppData\\Local\\ms-playwright\\chromium-1243\\chrome-win64\\chrome.exe\r\n    \u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\r\n    \u2551 Looks like Playwright was just installed or updated.       \u2551\r\n    \u2551 Please run the following command to download new browsers: \u2551\r\n    \u2551                                                            \u2551\r\n    \u2551     npx playwright install                                 \u2551\r\n    \u2551                                                            \u2551\r\n    \u2551 \u003C3 Playwright Team                                         \u2551\r\n    \u255A\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255D\r\n\r\n    Error Context: test-results\\frontend.e2e-Frontend-can-go-on-homepage-chromium\\error-context.md\r\n\r\n\r\n[2/4] [chromium] \u203A tests\\e2e\\admin.e2e.spec.ts:21:3 \u203A Admin Panel \u203A can navigate to dashboard\r\n[chromium] \u203A tests\\e2e\\admin.e2e.spec.ts:21:3 \u203A Admin Panel \u203A can navigate to dashboard\r\n[\u28F7] Pulling schema from database...\r\n\r\n[\u28EF] Pulling schema from database...\r\n\r\n[\u28DF] Pulling schema from database...\r\n\r\n[\u2713] Pulling schema from database...\r\n\r\n  2) [chromium] \u203A tests\\e2e\\admin.e2e.spec.ts:21:3 \u203A Admin Panel \u203A can navigate to dashboard \u2500\u2500\u2500\u2500\u2500\u2500\u2500\r\n\r\n    Error: browserType.launch: Executable doesn\u0027t exist at C:\\Users\\neers\\AppData\\Local\\ms-playwright\\chromium-1243\\chrome-win64\\chrome.exe\r\n    \u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\r\n    \u2551 Looks like Playwright was just installed or updated.       \u2551\r\n    \u2551 Please run the following command to download new browsers: \u2551\r\n    \u2551                                                            \u2551\r\n    \u2551     npx playwright install                                 \u2551\r\n    \u2551                                                            \u2551\r\n    \u2551 \u003C3 Playwright Team                                         \u2551\r\n    \u255A\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255D\r\n\r\n    Error Context: test-results\\admin.e2e-Admin-Panel-can-navigate-to-dashboard-chromium\\error-context.md\r\n\r\n    Error Context: test-results\\admin.e2e-Admin-Panel-can-navigate-to-dashboard-chromium\\error-context.md\r\n\r\n\r\n[3/4] [chromium] \u203A tests\\e2e\\admin.e2e.spec.ts:28:3 \u203A Admin Panel \u203A can navigate to list view\r\n[4/4] [chromium] \u203A tests\\e2e\\admin.e2e.spec.ts:35:3 \u203A Admin Panel \u203A can navigate to edit view\r\n  2 failed\r\n    [chromium] \u203A tests\\e2e\\admin.e2e.spec.ts:21:3 \u203A Admin Panel \u203A can navigate to dashboard \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\r\n    [chromium] \u203A tests\\e2e\\frontend.e2e.spec.ts:11:3 \u203A Frontend \u203A can go on homepage \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\r\n  2 did not run\r\n",
+        "durationMs": 12704
+      },
+      {
+        "name": "homepage-http-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/src_app_(frontend)_styles_0-lpwgazubtml.css\u0022 data-precedence=\u0022next_static/chunks/src_app_(frontend)_styles_0-lpwgazubtml.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_1qif2m7d1cb_f._.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/1q96_modules_next_dist_compiled_react-dom_cjs_react-dom_development_1sqry0_53krp4.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-dom_0grqycjrj6mju._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_090k2jmam7qwg.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_1amofcmz--cdp._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_client_1wygxxh5rwq0t._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/0nn8_%40swc_helpers_cjs_03rh8y8dbakt3._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1anvha4rlo79g._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-_0kkcoekrjz1jk._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_10aj34o4y8yjs._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_20wefz_f1k6jn._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_0kxd73npn0bng._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_1aa47hljo-d43._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/src_app_(frontend)_1mp4m83s9v6do._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003ENova Market \u2014 Everyday Tech\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Thoughtful tech and useful essentials, chosen for everyday living.\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_build_polyfills_polyfill-nomodule.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cdiv class=\u0022bg-[#103c36] px-4 py-2 text-center text-xs font-medium tracking-wide text-white sm:text-sm\u0022\u003EThoughtful tech, made for every day \u003Cspan class=\u0022px-2 text-lime-200\u0022\u003E\u00B7\u003C/span\u003EFree delivery on orders over \u20B9999\u003C/div\u003E\u003Cheader class=\u0022sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 shadow-[0_4px_18px_rgba(15,23,42,0.04)] backdrop-blur\u0022\u003E\u003Cdiv class=\u0022mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-4 sm:px-6 lg:px-8\u0022\u003E\u003Ca class=\u0022flex items-center gap-3\u0022 aria-label=\u0022Nova Market home\u0022 href=\u0022/\u0022\u003E\u003Cspan class=\u0022flex h-11 w-11 items-center justify-center rounded-2xl bg-[#145a50] text-xl font-black text-lime-200 shadow-sm\u0022\u003EN\u003C/span\u003E\u003Cspan class=\u0022leading-tight\u0022\u003E\u003Cspan class=\u0022block text-lg font-extrabold tracking-[0.12em] text-slate-900\u0022\u003ENOVA\u003C/span\u003E\u003Cspan class=\u0022block text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500\u0022\u003EEveryday tech\u003C/span\u003E\u003C/span\u003E\u003C/a\u003E\u003Cnav aria-label=\u0022Main navigation\u0022 class=\u0022order-3 flex w-full items-center gap-1 overflow-x-auto whitespace-nowrap pb-1 text-sm font-medium text-slate-600 sm:order-2 sm:w-auto sm:pb-0\u0022\u003E\u003Ca class=\u0022rounded-full px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-900\u0022 href=\u0022/shop\u0022\u003EShop\u003C/a\u003E\u003Ca class=\u0022rounded-full px-3 py-2 transition hover:bg-emerald-50 hover:text-emerald-900\u0022 href=\u0022/shop#catalog\u0022\u003EDiscover\u003C/a\u003E\u003C/nav\u003E\u003Cdiv class=\u0022order-2 flex items-center gap-2 sm:order-3\u0022\u003E\u003Ca aria-label=\u0022Open wishlist\u0022 class=\u0022flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-lg text-slate-700 transition hover:border-emerald-200 hover:bg-emerald-50\u0022 href=\u0022/wishlist\u0022\u003E\u2661\u003C/a\u003E\u003Ca class=\u0022hidden rounded-full px-3 py-2 text-sm font-semibold text-slate-700 transition hove\n\u2026[truncated]",
+        "durationMs": 194
+      }
+    ],
+    "executions": [
+      {
+        "source": "typescript-no-emit",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "exec",
+          "tsc",
+          "--",
+          "--noEmit"
+        ],
+        "cwd": "C:\\Users\\neers\\Downloads\\React js\\payload-learning",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "test:int"
+        ],
+        "cwd": "C:\\Users\\neers\\Downloads\\React js\\payload-learning",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "browser-e2e-tests",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "test:e2e"
+        ],
+        "cwd": "C:\\Users\\neers\\Downloads\\React js\\payload-learning",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "homepage-http-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "cwd": "C:\\Users\\neers\\Downloads\\React js\\payload-learning",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
