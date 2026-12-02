@@ -2,6 +2,12 @@ import type { CollectionConfig } from 'payload'
 
 export const Users: CollectionConfig = {
   slug: 'users',
+  access: {
+    create: () => true,
+    read: ({ req: { user } }) => user?.role === 'admin',
+    update: ({ req: { user } }) => user?.role === 'admin',
+    delete: ({ req: { user } }) => user?.role === 'admin',
+  },
   admin: {
     useAsTitle: 'email',
   },
@@ -35,6 +41,10 @@ export const Users: CollectionConfig = {
       ],
       defaultValue: 'user',
       required: true,
+      access: {
+        create: ({ req: { user } }) => user?.role === 'admin',
+        update: ({ req: { user } }) => user?.role === 'admin',
+      },
     },
   ],
 }

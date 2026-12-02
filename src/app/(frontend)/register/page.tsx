@@ -26,7 +26,6 @@ export default function RegisterPage() {
           name,
           email,
           password,
-          role: 'user',
         }),
       })
 
