@@ -31,7 +31,8 @@ export default function LoginPage() {
       }
 
       alert('Login successful!')
-      router.push('/shop')
+      const redirectTo = new URLSearchParams(window.location.search).get('redirect')
+      router.push(redirectTo === '/checkout' ? redirectTo : '/shop')
       router.refresh()
     } catch (error) {
       alert(error instanceof Error ? error.message : 'Login failed')
@@ -84,6 +85,12 @@ export default function LoginPage() {
             Need an account?{' '}
             <Link
               href="/register"
+              onClick={(event) => {
+                if (new URLSearchParams(window.location.search).get('redirect') === '/checkout') {
+                  event.preventDefault()
+                  router.push('/register?redirect=%2Fcheckout')
+                }
+              }}
               className="font-semibold text-emerald-800 hover:text-emerald-600"
             >
               Register

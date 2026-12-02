@@ -36,7 +36,8 @@ export default function RegisterPage() {
       }
 
       alert('Account created successfully!')
-      router.push('/login')
+      const redirectTo = new URLSearchParams(window.location.search).get('redirect')
+      router.push(redirectTo === '/checkout' ? '/login?redirect=%2Fcheckout' : '/login')
     } catch (error) {
       alert(error instanceof Error ? error.message : 'Registration failed')
     } finally {
@@ -97,7 +98,16 @@ export default function RegisterPage() {
 
         <p className="mt-4 text-sm">
           Already have an account?{' '}
-          <Link href="/login" className="font-semibold text-emerald-800 hover:text-emerald-600">
+          <Link
+            href="/login"
+            onClick={(event) => {
+              if (new URLSearchParams(window.location.search).get('redirect') === '/checkout') {
+                event.preventDefault()
+                router.push('/login?redirect=%2Fcheckout')
+              }
+            }}
+            className="font-semibold text-emerald-800 hover:text-emerald-600"
+          >
             Log in
           </Link>
         </p>
