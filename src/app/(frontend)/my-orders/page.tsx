@@ -97,7 +97,7 @@ export default async function MyOrdersPage() {
               🛍
             </div>
             <h2 className="!m-0 text-xl font-bold text-slate-950">No orders yet</h2>
-            <p className="mx-auto mt-2 max-w-md !m-0 text-slate-500">
+            <p className="!mx-auto !mt-2 !mb-0 max-w-md text-slate-500">
               When you place an order, you can follow its progress and review the details here.
             </p>
             <Link
